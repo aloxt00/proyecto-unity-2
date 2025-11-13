@@ -1,2 +1,1 @@
-# proyecto-unity-2
-o
+print("hello word")
